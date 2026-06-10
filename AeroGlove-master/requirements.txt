@@ -1,0 +1,21 @@
+1. Phiên bản Python:
+
+Sử dụng: Python 3.11.9
+
+2. Quản lý thư viện Flet (Giao diện):
+
+Lệnh xóa bản cũ/lỗi:
+python -m pip uninstall flet flet-desktop flet-core flet-runtime -y
+
+Lệnh cài bản chuẩn:
+python -m pip install flet==0.19.0 flet-desktop==0.19.0
+
+3. Thư viện xử lý AI & Camera:
+
+Lệnh cài:
+python -m pip install opencv-python mediapipe
+
+4. Thư viện điều khiển Chuột & Phím:
+
+Lệnh cài:
+python -m pip install pyautogui keyboard
